@@ -1,4 +1,6 @@
-# PulseChat: Real-Time Chat App
+# PulseChat
+
+**Real-Time Chat App**
 
 A room-based chat app built with Node.js, Express and Socket.io. Users join a room and talk with everyone in it in real time.
 
